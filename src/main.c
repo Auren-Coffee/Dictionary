@@ -61,8 +61,8 @@ on_about (GSimpleAction *action, GVariant *param, gpointer data)
     _("An offline dictionary for GNOME, backed by the Open English WordNet. "
       "Look up definitions, synonyms, antonyms and pronunciations without a "
       "network connection."));
-  adw_about_dialog_set_website (a, "https://github.com/shlok2721-web/Dictionary");
-  adw_about_dialog_set_issue_url (a, "https://github.com/shlok2721-web/Dictionary/issues");
+  adw_about_dialog_set_website (a, "https://github.com/Auren-Coffee/Dictionary");
+  adw_about_dialog_set_issue_url (a, "https://github.com/Auren-Coffee/Dictionary/issues");
   adw_about_dialog_set_copyright (a, "\u00a9 2026 Dictionary contributors");
   adw_dialog_present (about, self->win ? GTK_WIDGET (self->win) : NULL);
 }

@@ -13,7 +13,7 @@ backed entirely by a local, compressed Open English WordNet database.
 <img alt="Platform" src="https://img.shields.io/badge/platform-Linux-1f2328?style=flat-square">
 <img alt="Toolkit" src="https://img.shields.io/badge/toolkit-GTK4%20%7C%20libadwaita-1f2328?style=flat-square">
 <img alt="Built with C" src="https://img.shields.io/badge/built%20with-C%20(gnu11)-1f2328?style=flat-square">
-<a href="https://github.com/shlok2721-web/Dictionary/releases/latest"><img alt="Latest Release" src="https://img.shields.io/github/v/release/shlok2721-web/Dictionary?style=flat-square&color=1f2328"></a>
+<a href="https://github.com/Auren-Coffee/Dictionary/releases/latest"><img alt="Latest Release" src="https://img.shields.io/github/v/release/Auren-Coffee/Dictionary?style=flat-square&color=1f2328"></a>
 <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-unspecified-1f2328?style=flat-square"></a>
 </p>
 
@@ -162,7 +162,7 @@ Every shortcut is `Ctrl`-based and chosen to stay clear of window-manager-level 
 
 ## Download and Run
 
-Grab a prebuilt binary from the [**latest release**](https://github.com/shlok2721-web/Dictionary/releases/latest) and run it — no installation required.
+Grab a prebuilt binary from the [**latest release**](https://github.com/Auren-Coffee/Dictionary/releases/latest) and run it — no installation required.
 
 ### Requirements
 
@@ -231,7 +231,7 @@ Paste the whole block into your terminal (or save it as a script and `source` it
 build_dictionary() {
 
 # 1. Clone the repository
-git clone https://github.com/shlok2721-web/Dictionary.git
+git clone https://github.com/Auren-Coffee/Dictionary.git
 cd Dictionary
 
 # 2. Locate the repository
@@ -636,7 +636,7 @@ This project's license has not been finalized yet — add a `LICENSE` file to th
 
 ## About
 
-The app's in-app **About** dialog (from the app menu, `F10`) links straight back here and to the [issue tracker](https://github.com/shlok2721-web/Dictionary/issues) — so feedback and bug reports are always one click away, no matter where someone got the build.
+The app's in-app **About** dialog (from the app menu, `F10`) links straight back here and to the [issue tracker](https://github.com/Auren-Coffee/Dictionary/issues) — so feedback and bug reports are always one click away, no matter where someone got the build.
 
 ## Acknowledgments
 
